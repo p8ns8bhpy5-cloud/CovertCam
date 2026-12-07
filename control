@@ -1,0 +1,11 @@
+Package: com.axs.covertcam
+Name: 隐私相机
+Version: 5.2.0
+Architecture: iphoneos-arm
+Description: 锁屏/后台静默录像的隐私相机插件
+Maintainer: Axs
+Author: Axs
+Section: Axs-Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://axs66.github.io/pro/icon/covertcam.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/covertcam/js.json

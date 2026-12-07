@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>title</key><string>隐私相机</string>
+    <key>items</key>
+    <array>
+        <dict>
+            <key>cell</key><string>PSGroupCell</string>
+            <key>label</key><string>基本设置</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>启用插件</string>
+            <key>key</key><string>enabled</string>
+            <key>defaults</key><string>com.axs.covertcam</string>
+            <key>default</key><false/>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>启停震动反馈</string>
+            <key>key</key><string>hapticFeedback</string>
+            <key>defaults</key><string>com.axs.covertcam</string>
+            <key>default</key><true/>
+        </dict>
+
+        <dict>
+            <key>cell</key><string>PSGroupCell</string>
+            <key>label</key><string>采集</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSRadioGroupCell</string>
+            <key>label</key><string>摄像头</string>
+            <key>key</key><string>cameraPosition</string>
+            <key>defaults</key><string>com.axs.covertcam</string>
+            <key>default</key><integer>0</integer>
+            <key>validTitles</key><array><string>后置</string><string>前置</string></array>
+            <key>validValues</key><array><integer>0</integer><integer>1</integer></array>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSRadioGroupCell</string>
+            <key>label</key><string>画质</string>
+            <key>key</key><string>videoQuality</string>
+            <key>defaults</key><string>com.axs.covertcam</string>
+            <key>default</key><integer>0</integer>
+            <key>validTitles</key><array><string>高清</string><string>中等</string><string>低清</string></array>
+            <key>validValues</key><array><integer>0</integer><integer>1</integer><integer>2</integer></array>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSSwitchCell</string>
+            <key>label</key><string>同时录制音频</string>
+            <key>key</key><string>recordAudio</string>
+            <key>defaults</key><string>com.axs.covertcam</string>
+            <key>default</key><true/>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSTextFieldCell</string>
+            <key>label</key><string>保存目录</string>
+            <key>key</key><string>saveFolder</string>
+            <key>defaults</key><string>com.axs.covertcam</string>
+            <key>default</key><string>Camera</string>
+            <key>placeholder</key><string>Camera</string>
+        </dict>
+
+        <dict>
+            <key>cell</key><string>PSGroupCell</string>
+            <key>label</key><string>触发手势</string>
+        </dict>
+        <dict>
+            <key>cell</key><string>PSRadioGroupCell</string>
+            <key>label</key><string>手势方式</string>
+            <key>key</key><string>gesture</string>
+            <key>defaults</key><string>com.axs.covertcam</string>
+            <key>default</key><integer>0</integer>
+            <key>validTitles</key><array>
+                <string>双击音量下</string>
+                <string>长按音量下</string>
+                <string>双击音量上</string>
+                <string>音量上 + 下同按</string>
+            </array>
+            <key>validValues</key><array>
+                <integer>0</integer><integer>1</integer><integer>2</integer><integer>3</integer>
+            </array>
+        </dict>
+    </array>
+</dict>
+</plist>
