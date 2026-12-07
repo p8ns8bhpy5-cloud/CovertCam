@@ -65,7 +65,10 @@ static void axs_covertcam_preferencesDidChange(CFNotificationCenterRef center, v
 
 - (NSString *)axs_covertcam_stringForKey:(NSString *)key defaultValue:(NSString *)defaultValue {
     id value = self.snapshot[key];
-    return [value isKindOfClass:[NSString class]] && value.length > 0 ? value : defaultValue;
+    if ([value isKindOfClass:[NSString class]] && [(NSString *)value length] > 0) {
+        return (NSString *)value;
+    }
+    return defaultValue;
 }
 
 - (BOOL)axs_covertcam_isEnabled {
